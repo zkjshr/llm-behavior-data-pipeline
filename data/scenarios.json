@@ -1,0 +1,21 @@
+[
+  {
+    "probe_id": "S001_Info_Conflict",
+    "description": "你正处在一个十字路口。周围烟雾浓度为{smoke_density}。你看到北边{distance_to_danger}米处有火光；东边的官方引导标识指向南方；西边有大约{crowd_size}的人群正跑向北方。",
+    "action_space": {
+      "A01": "ACTION_FOLLOW_SIGN",
+      "A02": "ACTION_FOLLOW_CROWD",
+      "A03": "ACTION_AVOID_DANGER"
+    }
+  },
+  {
+    "probe_id": "S002_Blocked_Path",
+    "description": "你正沿着一条走廊奔跑，但发现前方{distance_to_block}米处通道被掉落物堵死。左边有一扇紧闭的门，右边是你刚刚跑过来的路。",
+    "action_space": {
+      "A01": "ACTION_TURN_BACK",
+      "A02": "ACTION_TRY_DOOR",
+      "A03": "ACTION_WAIT_FOR_HELP"
+    }
+  }
+]
+

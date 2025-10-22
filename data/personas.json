@@ -1,0 +1,27 @@
+[
+  {
+    "persona_id": "P001_Anxious_Mother",
+    "description": "一位带着小孩的焦虑型母亲，对环境不熟，有从众倾向。",
+    "attributes": {
+      "psychology_panic_tendency": 0.8,
+      "psychology_follow_tendency": 0.9,
+      "cognition_familiarity": 0.1,
+      "sensory_vision_acuity": 0.9,
+      "physical_mobility_score": 0.7,
+      "social_has_dependents": 1
+    }
+  },
+  {
+    "persona_id": "P002_Calm_Staff",
+    "description": "一位冷静且熟悉环境的枢纽员工，有疏散责任感。",
+    "attributes": {
+      "psychology_panic_tendency": 0.1,
+      "psychology_follow_tendency": 0.2,
+      "cognition_familiarity": 0.9,
+      "sensory_vision_acuity": 1.0,
+      "physical_mobility_score": 1.0,
+      "social_has_dependents": 0
+    }
+  }
+]
+
